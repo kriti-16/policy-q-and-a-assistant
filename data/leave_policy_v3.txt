@@ -1,0 +1,98 @@
+LEAVE POLICY
+============
+
+Policy: Leave Policy
+Version: v3
+Effective date: 2025-01-01
+Status: Approved
+Owner: Human Resources
+Access: employee
+Company: Acme Digital Services Ltd (fictional)
+
+SYNTHETIC SAMPLE DOCUMENT created for a hackathon. The company and all rules are fictional.
+
+
+1. Purpose
+This policy explains the types of leave available to employees, how leave is earned, and how to apply for it.
+
+2. Scope
+This policy applies to all permanent employees in India. Interns and contractors follow the leave terms in their contracts.
+
+3. Definitions
+Leave year: 1 January to 31 December.
+Working day: Monday to Friday, excluding public holidays.
+HR portal: the system used to apply for and approve leave.
+
+4. Roles and responsibilities
+Employee: plans leave in advance and records all leave in the HR portal.
+Reporting manager: approves or rejects leave requests within 2 working days.
+Human Resources: maintains leave balances and answers questions on this policy.
+
+5. Annual leave
+
+5.1 Entitlement
+Full-time employees are entitled to 20 days of paid annual leave per leave year, credited at 1.67 days per month. Part-time employees receive leave in proportion to their contracted hours.
+
+5.2 Carry forward
+Up to 5 unused annual leave days may be carried forward to the next leave year. Carried forward days expire on 31 March if not used. Unused days above 5 lapse on 31 December.
+
+5.3 Encashment
+Annual leave cannot be encashed during employment. On resignation, up to 15 days of unused annual leave are paid out.
+
+5.4 Applying for leave
+Planned annual leave must be applied for in the HR portal and approved by the reporting manager at least 5 working days in advance. Leave of more than 10 consecutive days needs 30 days of notice.
+
+6. Sick leave
+
+6.1 Entitlement
+Employees are entitled to 10 days of paid sick leave per leave year. Unused sick leave does not carry forward.
+
+6.2 Medical certificate
+A medical certificate is required for sick leave longer than 2 consecutive days.
+
+6.3 Informing the manager
+Employees must inform their manager by 10:00 on the first day of sickness.
+
+7. Parental leave
+
+7.1 Birthing parent
+Birthing parents are entitled to 26 weeks of paid parental leave, of which up to 8 weeks may be taken before the expected delivery date.
+
+7.2 Other parents
+Other parents, including adoptive parents, are entitled to 2 weeks of paid parental leave, to be taken within 6 months of the birth or adoption.
+
+7.3 Adoption
+An employee adopting a child under 3 months old is entitled to 12 weeks of paid adoption leave.
+
+8. Other leave
+
+8.1 Bereavement leave
+Employees may take up to 5 days of paid bereavement leave on the death of an immediate family member.
+
+8.2 Marriage leave
+Employees may take 3 days of paid leave for their own marriage, once during employment.
+
+8.3 Public holidays
+The company publishes a list of 10 public holidays for each location before the start of the leave year.
+
+8.4 Leave without pay
+Leave without pay of up to 3 months may be granted in special cases with approval from the Department Head and HR.
+
+9. Leave during notice period
+Annual leave during the notice period needs manager approval and does not shorten the notice period.
+
+10. Non-compliance
+Failure to follow this policy may lead to disciplinary action in line with the Disciplinary Policy, recovery of any amount paid incorrectly, and loss of related privileges.
+
+11. Related documents
+Work From Home Policy, Code of Conduct.
+
+12. Review
+This policy is owned by Human Resources and is reviewed every 12 months. Questions about this policy should be sent to hr.helpdesk@acme.example.
+
+13. Revision history
+The table below lists the versions of this policy.
+Version | Effective date | Summary of change
+v1 | 2021-01-01 | First issue.
+v2 | 2023-01-01 | Parental leave increased.
+v3 | 2025-01-01 | Carry forward limit changed to 5 days; bereavement leave added.
