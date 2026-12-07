@@ -15,6 +15,12 @@ st.title("📘 Policy Q&A Assistant")
 st.caption("Answers come only from approved policy documents, with sources.")
 
 role = st.selectbox("Your role", ["employee", "manager"])
+
+# Clear the previous answer when the role changes, so nothing carries over
+if st.session_state.get("role") != role:
+    st.session_state["role"] = role
+    st.session_state.pop("last", None)
+
 question = st.text_input("Ask a policy question",
                          placeholder="e.g. When must travel expense claims be submitted?")
 
@@ -41,16 +47,18 @@ if last:
     col1, col2 = st.columns(2)
     if col1.button("👍 Helpful"):
         save_log({"time": datetime.now().isoformat(timespec="seconds"),
-                  "feedback": "up", "question": last["question"]})
+                  "role": role, "feedback": "up", "question": last["question"]})
         st.toast("Thanks for the feedback!")
     if col2.button("👎 Not helpful"):
         save_log({"time": datetime.now().isoformat(timespec="seconds"),
-                  "feedback": "down", "question": last["question"]})
+                  "role": role, "feedback": "down", "question": last["question"]})
         st.toast("Thanks, we'll review this answer.")
 
-with st.expander("Audit log (last 10 entries)"):
-    if LOG.exists():
-        for line in LOG.read_text(encoding="utf-8").splitlines()[-10:]:
-            st.json(json.loads(line))
-    else:
-        st.write("No questions yet.")
+# Only managers may see the audit log
+if role == "manager":
+    with st.expander("Audit log (last 10 entries, managers only)"):
+        if LOG.exists():
+            for line in LOG.read_text(encoding="utf-8").splitlines()[-10:]:
+                st.json(json.loads(line))
+        else:
+            st.write("No questions yet.")
