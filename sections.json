@@ -1406,7 +1406,7 @@
   {
     "file": "travel_and_expense_policy_v2.docx",
     "section": "7.1 Hotel limits",
-    "text": "Hotels must be booked from the approved hotel list. The nightly room limits, including taxes, are shown below.\n",
+    "text": "Hotels must be booked from the approved hotel list. The nightly room limits, including taxes, are shown below.\nCity type | Limit per night\nTier 1 city | INR 9,000\nOther Indian city | INR 6,000\nInternational | USD 200\n",
     "policy": "Travel and Expense Policy",
     "version": "v2",
     "effective_date": "2025-04-01",
@@ -1424,7 +1424,7 @@
   {
     "file": "travel_and_expense_policy_v2.docx",
     "section": "8. Daily allowance (per diem)",
-    "text": "The per diem covers meals, tips and local incidental costs. Receipts are not needed for the per diem.\n",
+    "text": "The per diem covers meals, tips and local incidental costs. Receipts are not needed for the per diem.\nTravel type | Per diem\nDomestic | INR 2,000\nInternational | USD 60\n",
     "policy": "Travel and Expense Policy",
     "version": "v2",
     "effective_date": "2025-04-01",
@@ -1586,7 +1586,7 @@
   {
     "file": "travel_and_expense_policy_v2.docx",
     "section": "16. Revision history",
-    "text": "The table below lists the versions of this policy.\n",
+    "text": "The table below lists the versions of this policy.\nVersion | Effective date | Summary of change\nv1 | 2023-01-01 | First issue.\nv2 | 2025-04-01 | Shorter claim deadline (15 days), digital receipts, higher allowances, higher advance limit, booking lead time added.\n",
     "policy": "Travel and Expense Policy",
     "version": "v2",
     "effective_date": "2025-04-01",
